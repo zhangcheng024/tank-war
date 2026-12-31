@@ -1,0 +1,18 @@
+# 依赖与运行时
+node_modules/
+runtime/
+
+# 构建与打包产物
+dist/
+build/
+build_test/
+build_test_inst/
+build_test_pkg/
+release/
+安装包/
+_build_tools/
+*.exe
+
+# Python 缓存
+__pycache__/
+*.pyc
